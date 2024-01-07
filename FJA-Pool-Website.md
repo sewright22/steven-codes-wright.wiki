@@ -1,5 +1,5 @@
 # How to Use the FJA Pool website
-Click the following link to get ready for some football! <a href="http://amerplayoffpool-test.stevencodeswright.com" target="_blank">Click Me!</a>
+Below are step-by-step instructions on creating your account and placing your Picks for the FJA Playoff Pool.
 
 ## Create Account
 To create your account, click on the "Click Here to Register" button.
@@ -51,3 +51,5 @@ but remember - you'll need to pay Professor Paul for each one!
 If you have any questions, feel free to reach out to Webmaster Steven Wright (sewright22@gmail.com) or Professor Paul (pzachlin@sbcglobal.net).
 
 Good luck!
+
+Get started here: <a href="http://amerplayoffpool-test.stevencodeswright.com" target="_blank">Click Me!</a>
