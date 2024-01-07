@@ -1,3 +1,5 @@
+markdown: kramdown
+
 # How to Use the FJA Pool website
 Click the following link to get ready for some football! <a href="https://amerplayoffpool-test.stevencodeswright.com" target="_blank" rel="noopener noreferrer">Click Me!</a>
 
