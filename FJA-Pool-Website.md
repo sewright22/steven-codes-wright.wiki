@@ -52,4 +52,4 @@ If you have any questions, feel free to reach out to Webmaster Steven Wright (se
 
 Good luck!
 
-Get started here: <a href="http://amerplayoffpool-test.stevencodeswright.com" target="_blank">Click Me!</a>
+Get started here: <a href="http://fjapool.com" target="_blank">Click Me!</a>
